@@ -5,15 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Manta Gallery Beta</title>
         <item>
             <title>1.1</title>
-            <pubDate>Sun, 13 Dec 2026 15:42:47 +0000</pubDate>
-            <sparkle:version>6</sparkle:version>
+            <pubDate>Sun, 13 Dec 2026 17:04:33 +0000</pubDate>
+            <sparkle:version>7</sparkle:version>
             <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/sonsoftheinternet/wallpaper-releases/releases/download/v1.1.0-beta.6/Wallpaper-Gallery-1.1-arm64.dmg" length="41198309" type="application/octet-stream" sparkle:edSignature="bQpxp/IyFxfY9RxgIZZ2bRZPOtblv1mI0GDW+LNHO5wGeRu1+pHgNzzA9gjbTQSRY77EdvZ3d4okxR2JkWBLBg=="></enclosure>
+            <enclosure url="https://github.com/sonsoftheinternet/wallpaper-releases/releases/download/v1.1.0-beta.7/Wallpaper-Gallery-1.1-arm64.dmg" length="49066208" type="application/octet-stream" sparkle:edSignature="9VbgFJFr/XPk53Ex/bLc0RYrCPgF/E9kmlp3rmjqmd9z8GiF+1mOvaeRDfcNY556NovFVbNx9f6lyh2PXG2bDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: UhZIcpGOOGKEV7lCE17ETosZCQ13j50UYEJu2zLe9ND4mgCLHdNK3PBHZLyz6zIF/d9rQYE3p0YKAenKgh+4BQ==
+edSignature: dUvoCrOhlOWSPBa33Jd4271A0bckOr68WsbiPlOGmA/Jh3JErCxQLcx4DyB3OLFjr/R9oeufXmG+M8cvVtuYCA==
 length: 1168
 -->
